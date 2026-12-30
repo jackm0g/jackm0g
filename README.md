@@ -1,6 +1,6 @@
 # Hi, I'm Jack
 
-I'm a master's student in electrical and computer engineering at the University of Oklahoma. I work on FPGA signal processing at the Advanced Radar Research Center. I like the beach, nature, and I'm always curious how the world works.
+I'm a master's student in electrical and computer engineering at the University of Oklahoma. I work on FPGA signal processing at the Advanced Radar Research Center. I like the beach, nature, and I'm constantly striving to learn more about how the world works.
 
 ## Projects
 
